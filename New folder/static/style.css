@@ -1,0 +1,183 @@
+/* ===========================================
+   Blockchain Privacy Lab
+=========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial,Helvetica,sans-serif;
+
+    background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+
+    color:white;
+
+    min-height:100vh;
+
+}
+
+/* Navbar */
+
+.navbar{
+
+    background:#020617 !important;
+
+    border-bottom:1px solid #334155;
+
+}
+
+/* Cards */
+
+.card{
+
+    background:rgba(30,41,59,.75);
+
+    backdrop-filter:blur(10px);
+
+    border:none;
+
+    border-radius:15px;
+
+    color:white;
+
+    margin-bottom:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+}
+
+.card-header{
+
+       background:#2563eb;
+
+    color:white;
+
+    font-weight:bold;
+
+    border-radius:15px 15px 0 0;
+
+    border:none;
+
+}
+
+/* Inputs */
+
+.form-control{
+
+    background:#0f172a;
+
+    color:white;
+
+    border:1px solid #475569;
+
+}
+
+.form-control:focus{
+
+    background:#0f172a;
+
+    color:white;
+
+    border-color:#3b82f6;
+
+    box-shadow:0 0 10px rgba(59,130,246,.4);
+
+}
+
+/* Textarea */
+
+textarea{
+
+    resize:none;
+
+}
+
+/* Buttons */
+
+.btn{
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+
+}
+
+/* Output Boxes */
+
+pre{
+
+    background:#020617;
+
+    color:#22c55e;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    min-height:180px;
+
+    overflow:auto;
+
+    white-space:pre-wrap;
+
+    word-wrap:break-word;
+
+}
+
+/* Dashboard Cards */
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    transition:.3s;
+
+}
+
+/* Headings */
+
+h2{
+
+    color:#60a5fa;
+
+    margin-bottom:20px;
+
+}
+
+/* Horizontal Rule */
+
+hr{
+
+    border:1px solid #334155;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .row>div{
+
+        margin-bottom:20px;
+
+    }
+
+    .navbar-brand{
+
+        font-size:22px !important;
+
+    }
+
+}
